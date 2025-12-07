@@ -1,0 +1,39 @@
+# Text-to-Image Generation Tutorial - Dependencies
+# ================================================
+#
+# Core Requirements for running text-to-image generation
+# with Stable Diffusion XL and related models
+
+# PyTorch - Deep Learning Framework
+# Note: For GPU support, install from https://pytorch.org/get-started/locally/
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Hugging Face Libraries
+diffusers>=0.24.0              # Main library for diffusion models
+transformers>=4.35.0           # For CLIP text encoder
+accelerate>=0.24.0             # Optimized model loading
+safetensors>=0.4.0             # Fast and safe model loading
+
+# Image Processing
+Pillow>=10.0.0                 # Image handling
+numpy>=1.24.0                  # Numerical operations
+
+# Visualization and Notebooks
+matplotlib>=3.7.0              # Plotting and visualization
+ipywidgets>=8.0.0              # Interactive widgets for notebooks
+tqdm>=4.65.0                   # Progress bars
+
+# Jupyter Support
+jupyter>=1.0.0                 # Jupyter notebooks
+ipykernel>=6.0.0               # Jupyter kernel
+
+# Optional but Recommended
+# -----------------------
+# xformers>=0.0.22             # Memory-efficient attention (uncomment if needed)
+# invisible-watermark>=0.2.0   # For SDXL watermarking
+
+# Development Tools (optional)
+# ---------------------------
+# black>=23.0.0                # Code formatting
+# flake8>=6.0.0                # Linting
